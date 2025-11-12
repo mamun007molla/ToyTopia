@@ -1,0 +1,8 @@
+[
+  { "categoryId": 1, "categoryName": "Building Blocks" },
+  { "categoryId": 2, "categoryName": "Action Figures" },
+  { "categoryId": 3, "categoryName": "Educational Toys" },
+  { "categoryId": 4, "categoryName": "Stuffed Animals" },
+  { "categoryId": 5, "categoryName": "Outdoor Play" },
+  { "categoryId": 6, "categoryName": "Arts & Crafts" }
+]
